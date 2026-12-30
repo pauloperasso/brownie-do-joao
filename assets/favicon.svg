@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Brownie do João">
+  <rect width="64" height="64" rx="12" fill="#4b1f14"/>
+  <rect x="14" y="18" width="36" height="30" rx="5" fill="#2b120d"/>
+  <path d="M18 26c7-5 12 5 19 0s8 4 13 1" fill="none" stroke="#b67a42" stroke-width="5" stroke-linecap="round"/>
+  <path d="M19 38h27" fill="none" stroke="#8f2437" stroke-width="4" stroke-linecap="round"/>
+  <path d="M21 18h26c-2-5-7-8-13-8-7 0-11 3-13 8Z" fill="#f3dfc2"/>
+</svg>

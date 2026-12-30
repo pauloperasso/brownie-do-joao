@@ -1,0 +1,17 @@
+{
+  "name": "Brownie do João",
+  "short_name": "Brownie João",
+  "description": "Brownie de Nutella artesanal em São Caetano e São Bernardo.",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fffdf7",
+  "theme_color": "#4b1f14",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "64x64",
+      "type": "image/svg+xml"
+    }
+  ]
+}
